@@ -178,7 +178,7 @@ export const PROJECTS = [
     ],
     tech: ['React.js', 'Vite', 'Redux Toolkit', 'Tailwind CSS', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT', 'Razorpay'],
     status: 'Featured MERN flagship project on resume.',
-    githubUrl: '',
+    githubUrl: 'https://github.com/praveen5925/aeternitas',
     liveUrl: '',
   },
   {

@@ -358,15 +358,16 @@ a {
   margin-top: clamp(28px, 4vw, 44px);
   display: grid;
   grid-template-columns: repeat(2, minmax(0, max-content));
-  gap: 16px 32px;
+  gap: 15px 24px;
 }
 
 .home-contact-item {
   display: inline-flex;
   align-items: center;
-  gap: 11px;
-  font-size: 0.9rem;
+  gap: 10px;
+  font-size: 0.87rem;
   color: #dedad4;
+  white-space: nowrap;
   transition: color var(--dur-fast) ease, transform var(--dur-fast) ease;
 }
 
@@ -1427,6 +1428,10 @@ a {
   .home-contact-grid {
     grid-template-columns: 1fr;
     gap: 12px;
+  }
+
+  .home-contact-item {
+    white-space: normal;
   }
 
   .projects-grid,
