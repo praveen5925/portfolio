@@ -1,0 +1,51 @@
+:root {
+  /* Palette — Apex dark obsidian & warm amber studio system */
+  --bg-outer: #09090b;
+  --bg-outer-warm: #1c1008;
+  --bg-surface: #121214;
+  --bg-surface-elevated: #19191d;
+  --bg-surface-hover: #212127;
+  --bg-glass: rgba(24, 24, 28, 0.72);
+  --bg-glass-strong: rgba(18, 18, 22, 0.88);
+
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-quiet: rgba(255, 255, 255, 0.06);
+  --border-warm: rgba(244, 190, 31, 0.28);
+
+  --accent-primary: #f4be1f;
+  --accent-hover: #ffd147;
+  --accent-ink: #121214;
+  --accent-orange: #e86a17;
+  --accent-amber-soft: rgba(244, 190, 31, 0.14);
+
+  --status-green: #2ecc71;
+
+  --text-primary: #f5f5f7;
+  --text-secondary: #a8a39c;
+  --text-muted: #76726c;
+
+  --dock-active-bg: #ffffff;
+  --dock-active-fg: #121214;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii */
+  --radius-frame: 26px;
+  --radius-card: 18px;
+  --radius-media: 16px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-frame: 0 36px 90px -24px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255, 255, 255, 0.09);
+  --shadow-dock: 0 16px 40px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  --shadow-amber-btn: 0 8px 24px -6px rgba(244, 190, 31, 0.45);
+  --shadow-card: 0 12px 32px -12px rgba(0, 0, 0, 0.55);
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-med: 320ms;
+}
